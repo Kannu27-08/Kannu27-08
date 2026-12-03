@@ -3,28 +3,23 @@
 
 ### 🎓 BCA Student | Aspiring Data Analyst
 
-Welcome to my GitHub profile!
-
-I'm a BCA student interested in Data Analytics. I enjoy working with data, learning new technologies and improving my technical skills.
-
 ## 👩‍💻 About Me
 
-- 🎓 Pursuing Bachelor of Computer Applications (BCA)
-- 📊 Learning and working with Microsoft Excel
-- 🗄️ Currently learning MySQL
+- 🎓 BCA Student
+- 📊 Learning Microsoft Excel
+- 🗄️ Currently Learning MySQL
 - 💻 Knowledge of C Programming
 - 📚 Knowledge of Tally
-- 🎯 Aspiring to become a Data Analyst
-- 🌱 Always ready to learn new things
+- 🎯 Aspiring Data Analyst
 
-## 🛠️ Technical Skills
+## 🛠️ Skills
 
 - Microsoft Excel
-- MySQL (Currently Learning)
+- MySQL
 - C Programming
 - Tally
 
-## 📚 Currently Learning
+## 🌱 Currently Learning
 
 - MySQL Queries
 - Database Management
@@ -32,5 +27,4 @@ I'm a BCA student interested in Data Analytics. I enjoy working with data, learn
 
 ## 🎯 My Goal
 
-To become a Data Analyst and build practical projects using data analysis tools.
-
+To become a Data Analyst and build practical projects.
